@@ -1,0 +1,2 @@
+# Sleep Stage Classification using Temporal Convolutional Networks
+A TensorFlow implementation of a Temporal Convolutional Network (TCN) for automatic five-class sleep stage classification from single-channel EEG. Built as an architectural study into causal dilated convolutions and imbalance-aware training, using the Sleep-EDF Expanded dataset with focal loss — achieving 95.23% test accuracy and a macro F1 of 0.86.
